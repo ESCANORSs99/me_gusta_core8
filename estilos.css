@@ -1,0 +1,97 @@
+body {
+    font-family: sans-serif;
+    margin:0;
+
+}
+
+
+.head {
+    color: white;
+    background-color: rgb(88, 88, 88);
+    text-align: center;
+    margin-top: 0px;
+    padding: 1px;
+    font-size: 10px;
+}
+
+.your-feed {
+    margin-left: 350px;
+    font-size: 30px;
+}
+
+.mainContent{
+display: flex;
+
+
+}
+
+
+.cont-izq {
+
+    display: flex;
+    padding: 30px;
+    margin-left: 20px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.perfil {
+    border: solid 2px black;
+    border-radius: 10px; 
+    padding: 20px;
+    height: 200px;
+}
+
+.cont-der {
+    display: flex;
+    flex-direction: column;
+    margin:10px;
+
+}
+
+.foto-perfil{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 2px solid #000000;
+    margin: 20px;
+}
+
+
+.post {
+
+    background-color: rgb(245, 241, 241);
+    border: solid 2px black;
+    border-radius: 5px;
+    margin: 10px 5px 10px 20px;
+    width:100% ;
+    padding: 1px 250px 1px 10px;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.post-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.likes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.likes button{
+    background-color: rgb(235, 204, 28);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+
